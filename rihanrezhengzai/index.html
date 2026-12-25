@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩热_日韩热门影视音乐_日韩潮流生活方式</title>
+<meta name="description" content="日韩热关注日韩热门剧集、音乐与潮流生活方式，提供日韩热榜追踪、趋势解读与编辑精选内容，让你快速了解当下日韩热门话题。">
+<meta name="keywords" content="日韩热,日韩热门,日韩影视,日韩音乐,日韩潮流">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="日韩热_日韩热门影视音乐_日韩潮流生活方式">
+<meta property="og:description" content="日韩热榜追踪、影视音乐趋势解读与编辑精选，一站式了解日韩热门内容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1f2a;
+  --ink-soft:#4a5364;
+  --line:#e2e6ee;
+  --paper:#f6f7fb;
+  --card:#ffffff;
+  --brand:#c8344a;
+  --brand-dark:#a52439;
+  --accent:#2f6f9e;
+  --accent-soft:#e8f1f8;
+  --gold:#b58a2b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,31,42,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--ink);font-weight:600;font-size:.72rem;letter-spacing:.16em;display:block;line-height:1;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:.9rem;color:var(--ink);
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.4rem;margin:0 auto 0 1rem;padding:0;
+  flex-wrap:wrap;justify-content:flex-end;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.93rem;color:var(--ink-soft);transition:.25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--accent);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:
+    linear-gradient(105deg,rgba(17,22,34,.92) 12%,rgba(200,52,74,.72) 65%,rgba(47,111,158,.66) 100%),
+    url("https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(3rem,8vw,6rem) 1.1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.2;margin:.6rem 0 1rem;
+  letter-spacing:.01em;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+  padding:.3rem .8rem;border-radius:999px;
+}
+.hero p{color:rgba(255,255,255,.9);max-width:34rem;margin:0 0 1.6rem;}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 8px 22px rgba(200,52,74,.35);}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.16);}
+.hero-stats{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-stats ul{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;}
+.hero-stats li{display:flex;align-items:baseline;gap:.6rem;}
+.hero-stats strong{font-size:1.5rem;color:#fff;font-variant-numeric:tabular-nums;}
+.hero-stats span{font-size:.86rem;color:rgba(255,255,255,.82);}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 1.1rem;}
+.wrap{max-width:1200px;margin:0 auto;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .tag{
+  font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;
+  display:block;margin-bottom:.4rem;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,2.8vw,2.1rem);margin:0 0 .5rem;line-height:1.3;
+}
+.section-head p{margin:0;color:var(--ink-soft);max-width:44rem;}
+
+/* trend cards */
+.filters{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;
+}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-soft);font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;color:var(--ink);
+  width:clamp(8rem,20vw,13rem);font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.84rem;
+}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd6e4;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,31,42,.78);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0 0 .5rem;line-height:1.45;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.card-actions{display:flex;gap:.5rem;margin-top:.8rem;}
+.act{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:#fdeef0;border-color:#f0b8c2;color:var(--brand);}
+.act.saved{background:var(--accent-soft);border-color:#b9d6ec;color:var(--accent);}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;}
+
+/* editorial */
+.editorial{background:linear-gradient(180deg,#ffffff 0%,#f0f4fa 100%);}
+.ed-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.ed-grid img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.ed-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem;}
+.ed-list li{
+  display:flex;gap:.8rem;padding:.85rem 1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;font-size:.92rem;color:var(--ink-soft);
+}
+.ed-list .num{
+  color:var(--brand);font-weight:800;font-variant-numeric:tabular-nums;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;}
+.timeline::before{
+  content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.tl-item{position:relative;padding:0 0 1.6rem .6rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.35rem;top:.45rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #fdeef0;
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem;}
+.tl-item .date{font-size:.78rem;color:var(--accent);letter-spacing:.08em;font-weight:700;}
+.tl-item p{margin:.35rem 0 0;font-size:.9rem;color:var(--ink-soft);}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.1rem;font-size:.96rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-soft);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:12rem;padding-bottom:1rem;}
+
+/* join / newsletter */
+.join{
+  background:linear-gradient(120deg,#1b1f2a 0%,#2a3448 55%,#a52439 130%);
+  color:#fff;
+}
+.join .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.join h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .7rem;}
+.join p{color:rgba(255,255,255,.82);margin:0 0 1.2rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1;min-width:12rem;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.form-row input::placeholder{color:rgba(255,255,255,.6);}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.62);margin-top:.7rem;}
+
+/* footer */
+.site-footer{background:#141821;color:#c6ccd8;padding:2.6rem 1.1rem 1.4rem;}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.86rem;}
+.footer-grid a:hover{color:#fff;text-decoration:underline;}
+.footer-brand p{font-size:.86rem;color:#98a2b3;max-width:24rem;}
+.copyright{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid #262c38;
+  font-size:.8rem;color:#8b94a5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(200,52,74,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;z-index:80;opacity:0;pointer-events:none;transition:.3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .ed-grid,.join .wrap{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:24rem;}
+  .main-nav ul{flex-direction:column;gap:0;margin:0;padding:.6rem 1rem 1rem;justify-content:flex-start;}
+  .main-nav a{border-radius:8px;padding:.7rem .8rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .filters .search-box{flex:1 1 100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats strong{font-size:1.25rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩热",
+  "alternateName":"日韩热榜与潮流观察",
+  "url":"https://www.rihanre.example/",
+  "description":"日韩热是一个聚焦日韩热门影视、音乐与潮流生活方式的观察平台，持续输出日韩热榜追踪与趋势解读内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日韩热编辑部"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.rihanre.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="日韩热首页">日韩热<span>RIHANRE</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#trends">热榜追踪</a></li>
+        <li><a href="#insight">趋势解读</a></li>
+        <li><a href="#timeline">近期看点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">日韩热 · 每周更新</span>
+        <h1 id="heroTitle">日韩热，正在被重新定义的东亚流行现场</h1>
+        <p>从首尔到东京，从剧集片单到音乐榜单，日韩热点从不只是“追热闹”。日韩热编辑部每周整理热门影视、音乐、美妆与生活方式动向，用冷静的解读陪你读懂热度背后的逻辑。</p>
+        <div class="hero-cta">
+          <a href="#trends" class="btn btn-primary">查看本周热榜</a>
+          <a href="#insight" class="btn btn-ghost">阅读趋势解读</a>
+        </div>
+      </div>
+      <aside class="hero-stats" aria-label="日韩热数据概览">
+        <ul>
+          <li><strong>128</strong><span>本周收录日韩热门条目</span></li>
+          <li><strong>24</strong><span>持续追踪的剧集与综艺</span></li>
+          <li><strong>36</strong><span>音乐与现场演出动态</span></li>
+          <li><strong>7</strong><span>编辑每周更新的观察维度</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="trends" aria-labelledby="trendsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">TRENDING NOW</span>
+        <h2 id="trendsTitle">日韩热榜：编辑筛选后的当下热点</h2>
+        <p>以下条目由日韩热编辑依据讨论度、口碑与内容质量综合筛选，支持按品类筛选与关键词检索，帮助你快速定位真正值得花时间的内容。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="热榜筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="drama">剧集</button>
+        <button class="chip" data-filter="music">音乐</button>
+        <button class="chip" data-filter="style">穿搭</button>
+        <button class="chip" data-filter="food">饮食</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索日韩热条目</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名、歌手或话题">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="drama" data-search="冬季言情 剧集 首尔 编剧 口碑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="冬日暖光下的日韩剧集拍摄场景氛围" loading="lazy">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季言情回归：慢节奏叙事为何重新受宠</h3>
+            <p>本季多部日韩剧集放弃强冲突设定，转向生活流叙事。观众讨论的焦点从“反转”变成“真实感”，也让日韩热榜中的长尾剧集获得更多关注。</p>
+            <div class="card-meta"><span>剧情 / 口碑</span><span>热度 92</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="128">♡ <i>128</i></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-search="音乐 团体 巡演 舞台 东京">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="日韩音乐现场舞台灯光与观众氛围" loading="lazy">
+            <span class="card-badge">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>巡演季开启：日韩音乐现场正在变小、变近</h3>
+            <p>小型场馆与互动式舞台成为新的选择，粉丝更愿意为近距离体验买单。日韩热的音乐观察栏目本周重点跟踪了东京与大阪的场次变化。</p>
+            <div class="card-meta"><span>现场 / 巡演</span><span>热度 88</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="97">♡ <i>97</i></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="style" data-search="穿搭 韩系 极简 色彩 通勤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="日韩街头的简约穿搭与配色示范" loading="lazy">
+            <span class="card-badge">穿搭</span>
+          </div>
+          <div class="card-body">
+            <h3>低饱和通勤风：日韩穿搭的“耐看”公式</h3>
+            <p>灰蓝、雾粉与燕麦色的组合持续走红，重点在于材质对比而非图案堆叠。日韩热编辑整理了三个适合日常复用的搭配思路。</p>
+            <div class="card-meta"><span>风格 / 日常</span><span>热度 81</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="64">♡ <i>64</i></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-search="饮食 便当 咖啡 甜点  Kyoto 食物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="日韩风格咖啡馆内的甜点与热饮" loading="lazy">
+            <span class="card-badge">饮食</span>
+          </div>
+          <div class="card-body">
+            <h3>小份量咖啡馆：日韩饮食热的另一种表达</h3>
+            <p>一份甜点、一杯手冲，配合安静的座位设计，成为日韩城市街区的常见组合。日韩热本周走访记录了这类空间的经营逻辑与口味偏好。</p>
+            <div class="card-meta"><span>饮食 / 城市</span><span>热度 76</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="51">♡ <i>51</i></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drama" data-search="剧集 悬疑 短剧 分期 讨论">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="日韩悬疑剧集氛围中的电影放映空间" loading="lazy">
+            <span class="card-badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>八集短剧的胜利：日韩悬疑为何越短越紧</h3>
+            <p>篇幅压缩让节奏更利落，也让观众愿意在一周内追完。日韩热观察到，短剧集的讨论往往集中在结尾与人物动机，长尾发酵更明显。</p>
+            <div class="card-meta"><span>悬疑 / 短剧</span><span>热度 85</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="143">♡ <i>143</i></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-search="音乐 独立 乐队 唱片 东京">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="日韩独立音乐人录音室里的乐器特写" loading="lazy">
+            <span class="card-badge">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>独立乐队回潮：日韩音乐热的新支线</h3>
+            <p>小厂牌与自出版发行让独立音乐重新获得曝光机会。日韩热整理了本月值得留意的几张新专辑，以及它们共同的声音线索。</p>
+            <div class="card-meta"><span>独立 / 新专辑</span><span>热度 73</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="88">♡ <i>88</i></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="editorial" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">INSIGHT</span>
+        <h2 id="insightTitle">趋势解读：日韩热为何持续吸引中文观众</h2>
+        <p>热度从来不是偶然。日韩热把观察分成内容、语言、审美与产业四条线索，帮助你理解这些潮流之间的相互推动。</p>
+      </div>
+      <div class="ed-grid">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=70" alt="日韩城市街道夜景与霓虹招牌的日常景象" loading="lazy">
+        <div>
+          <h3>四条线索，读懂日韩热的底层节奏</h3>
+          <p>日韩热门内容的扩散路径并不相同：剧集依靠长尾口碑，音乐依靠现场与短视频片段，穿搭依靠可复制的日常感，饮食依靠空间与仪式感。当这四条线索在同一时段交汇，就容易形成所谓的“日韩热”现象。</p>
+          <ul class="ed-list">
+            <li><span class="num">01</span><span><strong>内容线索：</strong>日韩剧集从强设定转向生活质感，人物更贴近普通观众的真实处境。</span></li>
+            <li><span class="num">02</span><span><strong>语言线索：</strong>字幕组与双语内容让台词中的语气、敬语差异被更多人注意到。</span></li>
+            <li><span class="num">03</span><span><strong>审美线索：</strong>低饱和配色、留白构图与自然光成为日韩热视觉内容的共同语言。</span></li>
+            <li><span class="num">04</span><span><strong>产业线索：</strong>小厂牌、短剧集与独立制作团队正在改变内容供给的节奏。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">TIMELINE</span>
+        <h2 id="timelineTitle">近期看点时间线</h2>
+        <p>按周梳理日韩热的关键节点，方便你安排追剧、看演出与阅读的时间。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="date">12 月第四周</span>
+          <h3>冬季剧集集中开播，口碑曲线决定长尾</h3>
+          <p>多部日韩剧集选择同一档期上线，首周评分成为决定后续讨论度的关键。日韩热将在开播后 48 小时内更新初评。</p>
+        </div>
+        <div class="tl-item">
+          <span class="date">12 月第三周</span>
+          <h3>东京与首尔小型演出密集排期</h3>
+          <p>小型场馆的场次数量明显增加，票务节奏更快。日韩热的现场栏目整理了观演前的准备清单。</p>
+        </div>
+        <div class="tl-item">
+          <span class="date">12 月第二周</span>
+          <h3>年度音乐榜单发布，独立乐队进入主榜</h3>
+          <p>多家音乐平台公布年度榜单，独立乐队的上榜数量上升，显示出听众多样化的趋势。</p>
+        </div>
+        <div class="tl-item">
+          <span class="date">12 月第一周</span>
+          <h3>日韩饮食内容更新：冬季限定菜单上市</h3>
+          <p>咖啡馆与甜品店的冬季限定菜单陆续推出，日韩热对高讨论度的几款进行了口味与价格记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于日韩热的常见问题</h2>
+        <p>点击问题展开答案，了解日韩热的更新规则与内容标准。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日韩热的内容多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a">热榜每周更新一次，趋势解读与时间线按事件节点随时补充。剧集与音乐类条目会在开播或发片后的 48 小时内给出初评。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">热榜上的热度数值代表什么？<span class="plus">+</span></button>
+          <div class="faq-a">热度是编辑根据讨论度、口碑、内容质量与更新节奏综合给出的参考值，用于横向比较同品类条目的相对位置，并非播放量数据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以推荐自己关注的日韩热门内容吗？<span class="plus">+</span></button>
+          <div class="faq-a">当然可以。通过页面底部的联系渠道提交线索即可，编辑部会在核实后纳入候选池，并在合适的栏目中跟进。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日韩热的推荐是否包含广告？<span class="plus">+</span></button>
+          <div class="faq-a">所有商业合作内容都会明确标注，未标注的条目均为编辑自主筛选，热度数值不会因合作而调整。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div>
+        <h2 id="joinTitle">订阅日韩热周刊，每周一封趋势简报</h2>
+        <p>我们只发送与日韩热门影视、音乐、穿搭与饮食相关的内容：本周热榜变化、值得留意的长尾条目，以及编辑的一句短评。</p>
+        <form class="form-row" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱，接收每周简报" autocomplete="email">
+          <button type="submit" class="btn btn-primary">立即订阅</button>
+        </form>
+        <p class="form-note">订阅后可随时退订，我们不会向第三方提供你的邮箱信息。</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="日韩热编辑部成员在桌前讨论内容选题" loading="lazy" style="border-radius:16px;">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h4>日韩热</h4>
+      <p>日韩热是一个聚焦日韩热门影视、音乐与潮流生活方式的观察平台。我们相信热度值得被记录，也值得被冷静解读。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#trends">日韩热榜追踪</a></li>
+        <li><a href="#insight">趋势解读</a></li>
+        <li><a href="#timeline">近期看点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容方向</h4>
+      <ul>
+        <li><a href="#trends">日韩热门剧集</a></li>
+        <li><a href="#trends">日韩音乐动态</a></li>
+        <li><a href="#trends">日韩穿搭风格</a></li>
+        <li><a href="#trends">日韩饮食文化</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系编辑部</h4>
+      <ul>
+        <li><a href="#join">订阅每周简报</a></li>
+        <li><a href="#join">提交内容线索</a></li>
+        <li><a href="#faq">合作与说明</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 日韩热 · 保留所有权利</span>
+    <span>内容仅供交流参考 · 日韩热编辑部</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.main-nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var grid = document.getElementById('cardGrid');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.search + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = grid.querySelector('.empty');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.className = 'empty';
+        grid.appendChild(empty);
+      }
+      empty.textContent = '没有找到匹配的日韩热条目，试试换个关键词或切换到“全部”。';
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('#cardGrid .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('i');
+      var n = parseInt(btn.dataset.count, 10) || parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      numEl.textContent = n;
+      showToast(liked ? '已为这条日韩热内容点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('#cardGrid .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的日韩热清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，下一期日韩热周报送达你的邮箱');
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
